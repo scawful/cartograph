@@ -29,7 +29,11 @@ _SKIP_DIRS = {
     "dist",
     "build",
     ".egg-info",
-    ".context",  # don't index our own DB directory
+    ".context",
+    "CMakeFiles",
+    "cmake-build-debug",
+    "cmake-build-release",
+    ".cmake",
 }
 
 # Max file size to parse (256 KB)
