@@ -17,11 +17,11 @@ test-unit:
 	$(VENV)/bin/pytest tests/ -v -m "not slow and not integration"
 
 lint:
-	$(VENV)/bin/ruff check src/ tests/
+	$(VENV)/bin/ruff check cartograph/ tests/
 
 format:
-	$(VENV)/bin/ruff format src/ tests/
+	$(VENV)/bin/ruff format cartograph/ tests/
 
 clean:
-	rm -rf $(VENV) build/ dist/ *.egg-info src/*.egg-info
+	rm -rf $(VENV) build/ dist/ *.egg-info
 	find . -type d -name __pycache__ -exec rm -rf {} +

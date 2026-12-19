@@ -17,11 +17,11 @@ Build & Test
 - `make format` — auto-format with ruff
 
 Architecture
-- `src/cartograph/parser.py` — tree-sitter AST extraction
-- `src/cartograph/models.py` — Symbol, Reference dataclasses
-- `src/cartograph/storage.py` — SQLite schema and CRUD
-- `src/cartograph/ingest.py` — directory walk + parse pipeline
-- `src/cartograph/cli/` — argparse CLI entry point
+- `cartograph/parser.py` — tree-sitter AST extraction
+- `cartograph/models.py` — Symbol, Reference dataclasses
+- `cartograph/storage.py` — SQLite schema and CRUD
+- `cartograph/ingest.py` — directory walk + parse pipeline
+- `cartograph/cli/` — argparse CLI entry point
 
 Response Contract
 - What changed

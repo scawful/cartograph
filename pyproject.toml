@@ -27,7 +27,8 @@ dev = [
 carto = "cartograph.cli:main"
 
 [tool.setuptools.packages.find]
-where = ["src"]
+where = ["."]
+include = ["cartograph*"]
 
 [tool.ruff]
 line-length = 100
